@@ -1,5 +1,5 @@
 # creativecomputingstudio
-My name is Rosalinda Morgades Nchaso. 
+My name is Rosalinda Morgades Nchaso. I am currently studying Creative Computing at the University of Portsmouth. My educational background is from Spain, where I completed my secondary school.
 
 My goals for this module is to develop my programming and coding skills, understand how creative computing works and learning how to use different digital tools and technologies as well as developing my confidence in creating my own digital projects.
 
